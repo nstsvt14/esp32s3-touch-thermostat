@@ -1,0 +1,8 @@
+# Showcase repository: only text and pictures.
+# Everything is ignored except Markdown files and images.
+*
+!*/
+!.gitignore
+!*.md
+!*.png
+!*.jpg
